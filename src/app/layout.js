@@ -1,3 +1,4 @@
+import { site } from '@/lib/site';
 import './globals.css';
 import FloatingActions from './components/FloatingActions/FloatingActions';
 import Providers from './Providers';
@@ -10,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: 'Critic Solutions',
     description: 'Building Seamless Digital Experiences',
-    url: 'https://Criticpicksolutions.com',
+    url: site,
     siteName: 'Critic Solutions',
     locale: 'en_US',
     type: 'website',

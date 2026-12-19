@@ -1,11 +1,13 @@
+import { site } from '@/lib/site';
 import { published } from '@/lib/blog';
 import { Listing } from './Views';
 
 export const dynamic = 'force-dynamic';
 export const metadata = {
   title: 'Blog | Critic Solutions',
+  alternates: { canonical: site + '/blog' },
   description: 'Articles on software development, design and digital marketing from Critic Solutions.',
-  openGraph: { title: 'Critic Solutions Blog', type: 'website' }
+  openGraph: { url: site + '/blog', title: 'Critic Solutions Blog', type: 'website' }
 };
 
 export default async function Blog() {

@@ -1,3 +1,4 @@
+import { site } from '@/lib/site';
 import { notFound } from 'next/navigation';
 import { article, published } from '@/lib/blog';
 import { Reader } from '../Views';
@@ -5,7 +6,7 @@ import { Reader } from '../Views';
 export const dynamic = 'force-dynamic';
 
 function urls(post) {
-  const url = new URL('/blog/' + post.slug, process.env.SITE_URL || 'https://criticpicksolutions.com').href;
+  const url = new URL('/blog/' + post.slug, site).href;
   const image = post.cover_type ? url + '/cover?social=1&v=' + encodeURIComponent(post.updated_at) : null;
   return { url, image };
 }
