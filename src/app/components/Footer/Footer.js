@@ -10,7 +10,7 @@ import { BsWhatsapp, BsLinkedin, BsFacebook, BsInstagram, BsTwitterX } from "rea
 const COLUMN_HREFS = {
   services: ['#services', '#services', '#services', '#services', '#services'],
   products: ['#ai-features', '#pricing', '#pricing', '#pricing'],
-  company: ['#overview', '#case-studies', '#', '#', '/contact'],
+  company: ['#overview', '#case-studies', '#', '/blog', '/contact'],
   legal: ['/privacy-policy', '/terms-of-service', '/cookie-policy'],
 };
 

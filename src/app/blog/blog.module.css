@@ -1,0 +1,67 @@
+.shell {
+  width: min(90%, var(--max-w));
+  margin: auto;
+  padding: 138px 0 96px;
+  min-height: 70vh;
+  overflow-wrap: anywhere;
+  color: var(--text-primary);
+}
+.shell h1, .shell h2 { font-family: var(--font-serif); line-height: 1.13; margin: 18px 0; }
+.shell h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); letter-spacing: -.035em; }
+.shell h2 { font-size: 1.65rem; }
+.shell p { line-height: 1.78; color: var(--text-secondary); white-space: pre-line; }
+.tools { display: flex; gap: 12px; flex-wrap: wrap; margin: 32px 0; }
+.tools input { flex: 1 1 240px; }
+.shell :is(input, select, textarea, button) {
+  font: inherit;
+  background: var(--bg-card);
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+.shell button { background: var(--bg-dark); color: var(--text-invert); cursor: pointer; }
+.grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill,minmax(min(100%,320px),1fr)); }
+.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.card:hover, .card:focus-visible { border-color: var(--accent-blue); box-shadow: var(--shadow-card); }
+.info { padding: 26px; }
+.meta, .reader a, .editor a { color: var(--accent-blue); font-size: .92rem; font-weight: 600; }
+.cover { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+.reader, .editor { max-width: 780px; margin: 0 auto 64px; }
+.reader article { margin: 38px 0; font-size: 1.12rem; }
+.reader h1 { font-size: clamp(2.1rem,5vw,3.65rem); }
+.reader p, .reader h2 { margin: 24px 0; }
+.reader .cover { border-radius: var(--radius-md); aspect-ratio: auto; }
+.editor form, .editor label, .editor nav { display: grid; gap: 12px; }
+.editor label { margin-top: 8px; }
+.editor nav { border-top: 1px solid var(--border); padding-top: 22px; }
+.editor textarea { resize: vertical; }
+.editor .danger { color: #fff; background: #a32020; }
+.reader .cover { height: auto; margin: 24px 0 8px; }
+.reader :is(h2,h3) { scroll-margin-top: 116px; }
+.reader :is(ul,ol) { padding-inline-start: 24px; list-style: revert; line-height: 1.8; }
+.reader li { list-style: revert; }
+.reader article a { text-decoration: underline; text-underline-offset: 3px; font-size: inherit; }
+.reader blockquote, .contents, .bio, .editor details {
+  border-radius: 14px; background: var(--bg-card); border: 1px solid var(--border);
+  margin-block: 24px; padding: 18px 22px;
+}
+.reader blockquote { border-inline-start: 4px solid var(--accent-blue); }
+.reader blockquote p { margin: 0; }
+.contents { display: grid; gap: 10px; font-size: .96rem; }
+.reader figcaption, .reader time { color: var(--text-secondary); font-size: .9rem; }
+.scroll, .reader pre { max-width: 100%; overflow: auto; }
+.scroll table { width: 100%; min-width: 480px; border-collapse: collapse; font-size: 1rem; line-height: 1.55; }
+.scroll :is(th,td) { padding: 14px; border: 1px solid var(--border); text-align: start; }
+.scroll th, .tags span { background: var(--bg-muted); }
+.author, .tags, .bar { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 14px; align-items: center; font-size: .94rem; }
+.author img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.tags span { padding: 6px 12px; border-radius: 18px; }
+.editor summary { cursor: pointer; font-weight: 600; }
+.editor details { margin: 4px 0; }
+.editor .bar button { padding: 8px 12px; font-size: .9rem; }
+.editor .reader { min-width: 0; margin: 0; }
+.editor form, .editor label { grid-template-columns: minmax(0,1fr); }
+.editor .thumb { max-width: 180px; height: auto; }

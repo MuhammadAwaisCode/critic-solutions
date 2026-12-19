@@ -19,7 +19,10 @@
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
     "react-icons": "^5.7.0",
-    "resend": "^6.37.0"
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "resend": "^6.37.0",
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
     "eslint": "^9.39.5",
